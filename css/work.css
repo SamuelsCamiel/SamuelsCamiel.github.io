@@ -2,12 +2,16 @@
     display: flex;
     position: relative;
     justify-content: center;
-    margin: auto ;
-    column-gap: 1.8rem;
+    margin: auto;
+    height: auto;
+    min-height: 300px;
+    column-gap: 5rem;
+    row-gap: 4rem;
+    padding-bottom: 13rem;
     top: 150px;
     background-color: #fed18f;
-    width: 95%;
-    height: 1600px;
+    width: 90%;
+  
     border-radius: 25px;
     flex-wrap: wrap;
 }
