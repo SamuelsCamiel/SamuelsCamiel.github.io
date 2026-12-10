@@ -16,6 +16,12 @@
     flex-wrap: wrap;
 }
 
+.projectIntroductie{
+    position:relative;
+    margin: auto;
+    width: 70%;
+}
+
 #introductieText{
     position: relative;
     text-align: center;
@@ -79,4 +85,12 @@
     padding: 15px;
     width: 70%;
     border-radius: 10px;
+}
+
+@media only screen and (max-width: 750px) {
+.projectIntroductie{
+    position:relative;
+    margin: 0;
+    width: 70%;
+}
 }
